@@ -1,14 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ADD8,100:1E3A8A&height=200&section=header&text=Yevhenii%20Pron&fontSize=48&fontColor=ffffff&fontAlignY=35&desc=Go%20Backend%20Developer&descSize=20&descAlignY=55" alt="Yevhenii Pron — Go Backend Developer" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=00ADD8&center=true&vCenter=true&width=640&lines=Go+Backend+Developer;REST+%C2%B7+gRPC+%C2%B7+event-driven+microservices;PostgreSQL+%C2%B7+Redis+%C2%B7+Kafka+%C2%B7+Kubernetes;Currently+building%3A+uptime+%E2%80%94+a+monitor+in+Go" alt="Typing intro" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
+    <img src="assets/header-dark.svg" alt="Yevhenii Pron — Go backend developer, AI-assisted engineering. Currently building uptime, a self-hosted monitor in Go." width="100%">
+  </picture>
 </p>
 
 <p align="center">
   I build backend services in <b>Go</b>: REST and gRPC APIs, event-driven microservices,<br>
-  and the boring-but-important parts around them — tests, CI/CD, metrics, traces and alerts.
+  and the boring-but-important parts around them — tests, CI/CD, metrics, traces and alerts.<br>
+  I work with AI agents every day and build LLM features the engineering way: contracts, evals, guardrails.
 </p>
 
 <h2 align="center">🔭 Currently building</h2>
@@ -93,9 +94,45 @@
     <td><sub>Prometheus · Grafana · OpenTelemetry + Jaeger · zap / slog · pprof</sub></td>
   </tr>
   <tr>
+    <td align="right"><b>AI</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,fastapi" alt="Python, FastAPI" height="40" /></td>
+    <td><sub>LLM APIs · agents & tool use · MCP · RAG · evals · Claude Code</sub></td>
+  </tr>
+  <tr>
     <td align="right"><b>Quality</b></td>
     <td><img src="https://skillicons.dev/icons?i=githubactions,git" alt="GitHub Actions, Git" height="40" /></td>
     <td><sub>testing · testify · gomock · testcontainers · golangci-lint · CI/CD</sub></td>
+  </tr>
+</table>
+</div>
+
+<h2 align="center">🤖 AI engineering</h2>
+
+<div align="center">
+<table>
+  <tr>
+    <th align="center">Building with LLMs</th>
+    <th align="center">Engineering with AI agents</th>
+  </tr>
+  <tr>
+    <td valign="top"><sub>
+      • LLM APIs: structured output, streaming, tool use<br>
+      • agents: tool loops, planning, traces<br>
+      • RAG: chunking, embeddings, hybrid search<br>
+      • MCP servers & tools, Claude Code skills<br>
+      • evals: golden sets, LLM-as-judge, pass@k<br>
+      • security: prompt injection, least privilege, rate limits<br>
+      • responsible release: risk register, bias tests, privacy
+    </sub></td>
+    <td valign="top"><sub>
+      • coding agents (Claude Code) in daily work<br>
+      • context engineering: CLAUDE.md, rules, memory<br>
+      • spec-driven development: OpenAPI as the contract<br>
+      • tests first — the spec the agent must pass<br>
+      • agent PRs go through the same CI and review<br>
+      • frontends generated from API contracts<br>
+      • model selection by task, cost and latency
+    </sub></td>
   </tr>
 </table>
 </div>
@@ -117,6 +154,3 @@
 </table>
 </div>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,100:00ADD8&height=120&section=footer" alt="" width="100%" />
-</p>
